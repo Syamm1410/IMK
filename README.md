@@ -100,13 +100,14 @@ Sistem akan menerima input apabila seluruh token berhasil dibaca sesuai aturan p
 Untuk menggunakan website ini, pengguna dapat mengikuti langkah-langkah berikut:
 
 1. Buka website melalui browser.
-2. Masukkan pernyataan kode pada kolom input yang tersedia atau pilih salah satu contoh kode.
-3. Tentukan kecepatan animasi sesuai keinginan.
-4. Tekan tombol **Jalankan** untuk memulai simulasi.
-5. Perhatikan bagaimana sistem memecah kode menjadi token dan memprosesnya melalui perpindahan state.
-6. Setelah proses selesai, hasil pemeriksaan akan ditampilkan pada halaman website.
+   **Link Website:** [https://simulasi-dfa.vercel.app/](https://simulasi-dfa.vercel.app/)
+3. Masukkan pernyataan kode pada kolom input yang tersedia atau pilih salah satu contoh kode.
+4. Tentukan kecepatan animasi sesuai keinginan.
+5. Tekan tombol **Jalankan** untuk memulai simulasi.
+6. Perhatikan bagaimana sistem memecah kode menjadi token dan memprosesnya melalui perpindahan state.
+7. Setelah proses selesai, hasil pemeriksaan akan ditampilkan pada halaman website.
 
-## Cara Menjalankan Proyek
+## Menjalankan Proyek Secara Local (Opsional)
 
 Website ini dibuat menggunakan HTML, CSS, dan JavaScript sehingga tidak memerlukan instalasi framework maupun database tambahan.
 
