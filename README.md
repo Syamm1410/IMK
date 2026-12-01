@@ -1,6 +1,6 @@
 # Simulasi Deterministic Finite Automaton (DFA)
 
-## Tentang Proyek
+## Tentang Proyek Kelompok
 
 Proyek ini merupakan sebuah website interaktif yang dibuat untuk membantu pengguna memahami cara kerja 
 **Deterministic Finite Automaton (DFA)** dalam mengenali dan memeriksa pola sintaks dari sebuah pernyataan kode sederhana.
@@ -10,6 +10,9 @@ Setiap bagian tersebut akan dikenali sebagai token, kemudian diproses berdasarka
 
 Website ini dibuat agar materi DFA yang biasanya dipelajari melalui teori dan diagram dapat dipahami dengan lebih mudah melalui simulasi secara langsung.
 Pengguna juga dapat melihat proses perpindahan state hingga sistem menentukan apakah kode yang dimasukkan termasuk valid atau tidak.
+<hr>
+<img width="1350" height="768" alt="image" src="https://github.com/user-attachments/assets/d7fb0808-2494-44aa-bc55-d1e11e7ef253" />
+
 
 ## Fitur Website
 
@@ -99,7 +102,7 @@ Sistem akan menerima input apabila seluruh token berhasil dibaca sesuai aturan p
 
 Untuk menggunakan website ini, pengguna dapat mengikuti langkah-langkah berikut:
 
-1. Buka website melalui browser.
+1. Buka website melalui browser. <hr>
    **Link Website:** [https://simulasi-dfa.vercel.app/](https://simulasi-dfa.vercel.app/)
 3. Masukkan pernyataan kode pada kolom input yang tersedia atau pilih salah satu contoh kode.
 4. Tentukan kecepatan animasi sesuai keinginan.
