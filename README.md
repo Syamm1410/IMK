@@ -1,6 +1,6 @@
 # Simulasi Deterministic Finite Automaton (DFA)
 
-## Tentang Proyek Kelompok
+## Tentang Proyek Kelompok 9 - A
 
 Proyek ini merupakan sebuah website interaktif yang dibuat untuk membantu pengguna memahami cara kerja 
 **Deterministic Finite Automaton (DFA)** dalam mengenali dan memeriksa pola sintaks dari sebuah pernyataan kode sederhana.
